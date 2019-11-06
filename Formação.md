@@ -10,9 +10,9 @@
 
 **[Auditoria, Contabilidade e Finanças](https://wpos.com.br/pos-graduacao/auditoria--contabilidade-e-financas)**
 
-4 - [MBA em Planejamento e Controle de Obras Públicas](https://wpos.com.br/pos-graduacao/curso/mba-planejamento-controle-obras-publicas) <br>
-5 - [MBA em Gestão Financeira e Orçamentária em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/gestao-financeira-orcamentaria-organizacoes-publicas) <br>
-6 - [MBA em Auditoria em Organizações do Setor Público](https://wpos.com.br/pos-graduacao/curso/auditoria-organizacoes-setor-publico) <br>
-7 - [MBA em Administração Patrimonial em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/administracao-patrimonial-organizacoes-publicas) <br>
+4 - [MBA em Gestão Financeira e Orçamentária em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/gestao-financeira-orcamentaria-organizacoes-publicas) <br>
+5 - [MBA em Administração Patrimonial em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/administracao-patrimonial-organizacoes-publicas) <br>
+6 - [MBA em Planejamento e Controle de Obras Públicas](https://wpos.com.br/pos-graduacao/curso/mba-planejamento-controle-obras-publicas) <br>
+7 - [MBA em Auditoria em Organizações do Setor Público](https://wpos.com.br/pos-graduacao/curso/auditoria-organizacoes-setor-publico) <br>
 
 Siga o plano **Prometheus** <br>
