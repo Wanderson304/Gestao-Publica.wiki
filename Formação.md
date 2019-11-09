@@ -8,7 +8,7 @@
 3 - [Pós-graduação MBA em Assistência Social e Saúde Pública](https://wpos.com.br/pos-graduacao/curso/assistencia-social-saude-publica)<br>
 
 
-**[Auditoria, Contabilidade e Finanças](https://wpos.com.br/pos-graduacao/auditoria--contabilidade-e-financas)** - (Quando estiver atuando na área) <br>
+**[Auditoria, Contabilidade e Finanças](https://wpos.com.br/pos-graduacao/auditoria--contabilidade-e-financas)** 
 
 4 - [Pós-graduação MBA em Gestão Financeira e Orçamentária em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/gestao-financeira-orcamentaria-organizacoes-publicas) <br>
 5 - [Pós-graduação MBA em Administração Patrimonial em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/administracao-patrimonial-organizacoes-publicas) <br>
