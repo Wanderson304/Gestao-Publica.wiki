@@ -7,7 +7,6 @@
 2 - [Pós-graduação MBA em Planejamento Educacional e Políticas Públicas](https://wpos.com.br/pos-graduacao/curso/planejamento-educacional-politicas-publicas/) <br>
 3 - [Pós-graduação MBA em Assistência Social e Saúde Pública](https://wpos.com.br/pos-graduacao/curso/assistencia-social-saude-publica)<br>
 
-**Obs: Veja os cursos da [Unifacear](https://www.unifacear.edu.br/pos/pos-graduacao-ead/)**
 
 **[Auditoria, Contabilidade e Finanças](https://wpos.com.br/pos-graduacao/auditoria--contabilidade-e-financas)** 
 
