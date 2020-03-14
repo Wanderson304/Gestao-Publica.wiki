@@ -15,6 +15,6 @@
 6 - [Pós-graduação MBA em Planejamento e Controle de Obras Públicas](https://wpos.com.br/pos-graduacao/curso/mba-planejamento-controle-obras-publicas) <br>
 7 - [Pós-graduação MBA em Auditoria em Organizações do Setor Público](https://wpos.com.br/pos-graduacao/curso/auditoria-organizacoes-setor-publico) <br>
 
-Siga o plano **Prometheus** <br>
+Siga o plano **Prometeu** <br>
 
 ================================================================
