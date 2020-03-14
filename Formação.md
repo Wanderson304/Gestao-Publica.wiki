@@ -3,7 +3,7 @@
 
 **[Ciências Públicas](https://wpos.com.br/pos-graduacao/politicas-publicas)**
 
-1 - [Pós-graduação MBA em Gestão Pública](https://wpos.com.br/pos-graduacao/curso/mba-gestao-publica/) <br> 
+1 - [Pós-graduação MBA em Gestão Pública Comtemporânia](https://www.unifacear.edu.br/pos/pos-graduacao-ead/mba-gestao/mba-em-gestao-publica-contemporanea/) <br>  
 2 - [Pós-graduação MBA em Planejamento Educacional e Políticas Públicas](https://wpos.com.br/pos-graduacao/curso/planejamento-educacional-politicas-publicas/) <br>
 3 - [Pós-graduação MBA em Assistência Social e Saúde Pública](https://wpos.com.br/pos-graduacao/curso/assistencia-social-saude-publica)<br>
 
