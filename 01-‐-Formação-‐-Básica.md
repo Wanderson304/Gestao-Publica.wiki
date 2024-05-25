@@ -11,8 +11,8 @@
 
 Obs:
 
-Durante a primeira Pós fazer em paralelo a **Formação Administrativa**  [VEJA AQUI]()<br>
-Durante a segunda Pós fazer em paralelo a **Formação preparação para concursos públicos Área Administrativa** [VEJA AQUI](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Ordem-de-Leitura)  <br>
+Durante a 1º Pós fazer em paralelo a **Formação Administrativa**  [VEJA AQUI](https://github.com/Wanderson304/Gestao-Publica/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Administrativa)<br>
+Durante a 2º Pós fazer em paralelo a **Formação preparação para concursos públicos Área Administrativa** [VEJA AQUI](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Ordem-de-Leitura)  <br>
 
 
 ================================================================
