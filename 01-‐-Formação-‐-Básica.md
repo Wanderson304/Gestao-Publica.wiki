@@ -9,5 +9,10 @@
 
 [[Ao finalizar a 3º Pós você já está preparada para trabalhar no Setor Público e Realizar Concursos Públicos]] <br>
 
+Obs:
+
+Durante a primeira Pós fazer em paralelo a **Formação Administrativa**  [VEJA AQUI]()<br>
+Durante a segunda Pós fazer em paralelo a **Formação preparação para concursos públicos Área Administrativa** [VEJA AQUI](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Ordem-de-Leitura)  <br>
+
 
 ================================================================
