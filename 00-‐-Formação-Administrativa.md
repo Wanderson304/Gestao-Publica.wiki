@@ -12,5 +12,5 @@ _Essa formação em em conjunto com a Formação Básica. Faça cada curso dentr
 [Administração de Empresas](https://www.udemy.com/course/administracao-de-empresas/?couponCode=LEADERSALE24A) <br>
 
 
-[[Até aqui você ja pode trabalhar como Analista Administrativo]] <br>
+[[Até aqui você ja pode trabalhar como Analista Administrativo e focar em concurso pública carreira Administrativa]] <br>
 
