@@ -1,10 +1,13 @@
 
 **Seguir os cursos abaixo para ter a capacidade para trabalhar na Administração Pública.**
 
+**Formação Básica**
 
 1 - [Pós-Graduação em Administração Pública]() - [[Em andament]] <br> 
 2 - [MBA em Administração Pública e Gerência de Cidades (Uniter)](https://www.uninter.com/pos-graduacao-ead/curso-administracao-publica-e-gerencia-de-cidades/) <br>
 3 - [Pós-Graduação em Governança Pública](https://grupoevolucao.com/curso/pos-governanca-publica/)<br>
+
+**Formação Básica**
 
 4 - [Pós-graduação MBA em Gestão Financeira e Orçamentária em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/gestao-financeira-orcamentaria-organizacoes-publicas) <br>
 5 - [Pós-graduação MBA em Administração Patrimonial em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/administracao-patrimonial-organizacoes-publicas) <br>
