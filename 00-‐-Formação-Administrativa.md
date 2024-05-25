@@ -1,6 +1,6 @@
 **Formação Administrativa**
 
-[[Essa formação em em conjunto com a Formação Básica. Faça cada curso dentro do seu tempo e limite]] <br>
+_Essa formação em em conjunto com a Formação Básica. Faça cada curso dentro do seu tempo e limite_ <br>
 
 [Auxiliar Administrativo + Informática Básica](https://www.udemy.com/course/auxiliar-de-gestao-empresarial/?couponCode=LEADERSALE24A) <br>
 [Auxiliar Administrativo | Rotinas Financeiras](https://www.udemy.com/course/auxiliar-administrativo-rotinas-financeiras/?couponCode=LEADERSALE24A) <br>
