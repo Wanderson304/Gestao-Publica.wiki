@@ -7,8 +7,8 @@ _Mínimo 2 horas de estudos a cada sábado_
 
 
 
-[Auxiliar Administrativo + Informática Básica](https://www.udemy.com/course/auxiliar-de-gestao-empresarial/?couponCode=LEADERSALE24A) - ... <br>
-[Auxiliar Administrativo | Rotinas Financeiras](https://www.udemy.com/course/auxiliar-administrativo-rotinas-financeiras/?couponCode=LEADERSALE24A) <br>
+[Auxiliar Administrativo + Informática Básica](https://www.udemy.com/course/auxiliar-de-gestao-empresarial/?couponCode=LEADERSALE24A) - OK <br>
+[Auxiliar Administrativo | Rotinas Financeiras](https://www.udemy.com/course/auxiliar-administrativo-rotinas-financeiras/?couponCode=LEADERSALE24A) - ... <br>
 [Auxiliar Administrativo + Excel do Básico ao Avançado](https://www.udemy.com/course/auxiliar-administrativo-e-excel-do-basico-ao-avancado/?couponCode=LEADERSALE24A) <br>
 
 [AULÃO DE EXCEL 2024 | Nível Básico](https://www.youtube.com/watch?v=I2taMQ3j6qo&list=PL_Q1UZN6PAWqrBdTnR7blwmzGXmkPzMVY) <br>
