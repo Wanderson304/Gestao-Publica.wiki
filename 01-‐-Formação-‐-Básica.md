@@ -4,7 +4,7 @@
 **Formação Básica**
 
 1 - [Pós-Graduação em Administração Pública]() - [[Concluida]] <br> 
-2 - [MBA em Práticas de Gestão na Administração Pública](https://faculdadefocus.com.br/curso/mba-em-praticas-de-gestao-na-administracao-publica?gad_source=1&gclid=Cj0KCQjwrKu2BhDkARIsAD7GBouTkDY5Oms82WLU05DV76ecGUsd8ljr8WlZM2LVlv7z5iYuyvr-78IaArEWEALw_wcB) - <br>
+2 - [MBA em Práticas de Gestão na Administração Pública](https://faculdadefocus.com.br/curso/mba-em-praticas-de-gestao-na-administracao-publica?gad_source=1&gclid=Cj0KCQjwrKu2BhDkARIsAD7GBouTkDY5Oms82WLU05DV76ecGUsd8ljr8WlZM2LVlv7z5iYuyvr-78IaArEWEALw_wcB) - ... <br>
 
 **Formação Avançada**
 
