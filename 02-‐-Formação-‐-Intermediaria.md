@@ -1,6 +1,7 @@
 **Formação ‐ Intermediaria**
 
-1 - [Pós-Graduação em Governança Pública](https://grupoevolucao.com/curso/pos-governanca-publica/)<br>
+1 - [Pós-graduação MBA em Administração Patrimonial em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/administracao-patrimonial-organizacoes-publicas) <br>
+2 - [Pós-Graduação em Governança Pública](https://grupoevolucao.com/curso/pos-governanca-publica/)<br>
 
 **Cursos para aumentar seu conhecimento em gestão pública** <br>
 [[Faça conforme seu interesse e disponibilidade]]
