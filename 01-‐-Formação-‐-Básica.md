@@ -9,7 +9,7 @@
 
 [[Ao finalizar a 2º Pós você já está preparada para trabalhar no Setor Público e Realizar Concursos Públicos]] <br>
 
-**Cursos complementares - foco em licitação**
+**Cursos complementares - foco em licitações**
 
 1 - [Contratações Públicas: Planejamento da Contratação](https://www.escolavirtual.gov.br/trilha/178) <br>
 2 - [Contratações Públicas: Seleção do Fornecedor](https://www.escolavirtual.gov.br/trilha/180) <br>
