@@ -9,6 +9,12 @@
 
 [[Ao finalizar a 2º Pós você já está preparada para trabalhar no Setor Público e Realizar Concursos Públicos]] <br>
 
+**Cursos complementares - foco em licitação**
+
+1 - [Contratações Públicas: Planejamento da Contratação](https://www.escolavirtual.gov.br/trilha/178) <br>
+2 - [Contratações Públicas: Seleção do Fornecedor](https://www.escolavirtual.gov.br/trilha/180) <br>
+3 - [Contratações Públicas: Gestão do Contrato](https://www.escolavirtual.gov.br/trilha/179) <br>
+
 Obs:
 
 Durante a 1º Pós fazer em paralelo a **Formação Administrativa**  [VEJA AQUI](https://github.com/Wanderson304/Gestao-Publica/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Administrativa)<br>
