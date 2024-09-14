@@ -8,5 +8,6 @@ Cronograma de estudos:
 
 - Trilha Administrativa <br>
 - Trilha Cursos superiores <br>
+- Línguas (Inglês) <br>
 
 
