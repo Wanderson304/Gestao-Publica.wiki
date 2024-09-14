@@ -3,9 +3,9 @@
 
 **Cursos Superiores**
 
-1 - Superior -  [Pós-Graduação em Administração Pública]() - [[Concluída]] <br> 
-2 - Trilha de    -    [Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) - ... <br>
-3 - Superior -  [MBA em Práticas de Gestão na Administração Pública](https://faculdadefocus.com.br/curso/mba-em-praticas-de-gestao-na-administracao-publica?gad_source=1&gclid=Cj0KCQjwrKu2BhDkARIsAD7GBouTkDY5Oms82WLU05DV76ecGUsd8ljr8WlZM2LVlv7z5iYuyvr-78IaArEWEALw_wcB) <br>
+1 - [Pós-Graduação em Administração Pública]() - [[Concluída]] <br> 
+2 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) - ... <br>
+3 - [MBA em Práticas de Gestão na Administração Pública](https://faculdadefocus.com.br/curso/mba-em-praticas-de-gestao-na-administracao-publica?gad_source=1&gclid=Cj0KCQjwrKu2BhDkARIsAD7GBouTkDY5Oms82WLU05DV76ecGUsd8ljr8WlZM2LVlv7z5iYuyvr-78IaArEWEALw_wcB) <br>
 
 [[Ao finalizar a 2º Pós você já está preparada para trabalhar no Setor Público e Realizar Concursos Públicos]] <br>
 
