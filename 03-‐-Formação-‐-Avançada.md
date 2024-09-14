@@ -3,5 +3,4 @@
 [[Os cursos abaixo não é obrigatório, são para você evoluir na carreira]] <br>
 
 1 - [Pós-graduação MBA em Gestão Financeira e Orçamentária em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/gestao-financeira-orcamentaria-organizacoes-publicas) <br>
-2 - [Pós-graduação MBA em Administração Patrimonial em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/administracao-patrimonial-organizacoes-publicas) <br>
-4 - [Pós-graduação MBA em Auditoria em Organizações do Setor Público](https://wpos.com.br/pos-graduacao/curso/auditoria-organizacoes-setor-publico) <br>
+2 - [Pós-graduação MBA em Auditoria em Organizações do Setor Público](https://wpos.com.br/pos-graduacao/curso/auditoria-organizacoes-setor-publico) <br>
