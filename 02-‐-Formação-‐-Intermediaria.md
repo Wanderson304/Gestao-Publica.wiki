@@ -2,7 +2,8 @@
 
 1 - [Pós-Graduação em Governança Pública](https://grupoevolucao.com/curso/pos-governanca-publica/)<br>
 
-**Cursos para aumentar seu conhecimento em gestão pública**
+**Cursos para aumentar seu conhecimento em gestão pública** <br>
+_Faça conforme seu interesse e disponibilidade_
 
 2 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte I)](https://www.escolavirtual.gov.br/trilha/25) <br>
 3 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte II)](https://www.escolavirtual.gov.br/trilha/26) <br>
