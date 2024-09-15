@@ -2,7 +2,7 @@
 
 1 - [Pós-graduação MBA em Administração Patrimonial em Organizações Públicas](https://www.iesb.br/cursos/pos-ead-em-administracao-patrimonial-em-organizacoes-publicas/) <br>
 
-**Cursos para aumentar seu conhecimento em gestão pública** <br>
+**Cursos complementares**
 
 [[Faça conforme seu interesse e disponibilidade]]
 
