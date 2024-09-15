@@ -10,6 +10,6 @@ Cronograma de estudos:
 - Trilha Cursos superiores <br>
 - Línguas (Inglês) <br>
 
-Obs: Excel todos os dias.
+[[Obs: Excel todos os dias]]
 
 
