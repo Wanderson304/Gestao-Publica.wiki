@@ -7,5 +7,3 @@
 
 3 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte II)](https://www.escolavirtual.gov.br/trilha/26) <br>
 4 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte III)](https://www.escolavirtual.gov.br/trilha/136) <br>
-5 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte IV)](https://www.escolavirtual.gov.br/trilha/28) <br>
-6 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte V)](https://www.escolavirtual.gov.br/trilha/123) <br>
