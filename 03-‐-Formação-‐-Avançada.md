@@ -2,6 +2,9 @@
 
 1 - [Pós-Graduação em Governança Pública](https://grupoevolucao.com/curso/pos-governanca-publica/)<br>
 
+2 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte IV)](https://www.escolavirtual.gov.br/trilha/28) <br>
+3 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte V)](https://www.escolavirtual.gov.br/trilha/123) <br>
+
 [[Os cursos abaixo não é obrigatório, são para você evoluir na carreira]] <br>
 
 1 - [Pós-graduação MBA em Gestão Financeira e Orçamentária em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/gestao-financeira-orcamentaria-organizacoes-publicas) <br>
