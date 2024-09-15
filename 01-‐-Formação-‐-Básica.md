@@ -3,7 +3,7 @@
 
 **Cursos Superiores**
 
-1 - [Pós-Graduação em Gestão Pública]() - [[Concluída]] <br> 
+1 - [Pós-Graduação em Gestão Pública]() - OK <br> 
 2 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) - ... <br>
 3 - [MBA em Práticas de Gestão na Administração Pública](https://faculdadefocus.com.br/curso/mba-em-praticas-de-gestao-na-administracao-publica?gad_source=1&gclid=Cj0KCQjwrKu2BhDkARIsAD7GBouTkDY5Oms82WLU05DV76ecGUsd8ljr8WlZM2LVlv7z5iYuyvr-78IaArEWEALw_wcB) <br>
 
@@ -11,9 +11,7 @@
 
 **Cursos complementares - foco em licitações**
 
-1 - [Contratações Públicas: Planejamento da Contratação](https://www.escolavirtual.gov.br/trilha/178) <br>
-2 - [Contratações Públicas: Seleção do Fornecedor](https://www.escolavirtual.gov.br/trilha/180) <br>
-3 - [Contratações Públicas: Gestão do Contrato](https://www.escolavirtual.gov.br/trilha/179) <br>
+1 - [Contratações Públicas: Gestão do Contrato](https://www.escolavirtual.gov.br/trilha/179) <br>
 
 Obs:
 
