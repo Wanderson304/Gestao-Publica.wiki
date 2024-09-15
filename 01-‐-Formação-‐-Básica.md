@@ -13,7 +13,7 @@
 **Cursos complementares**
 
 5 - [Trilha: Contratações Públicas: Gestão do Contrato](https://www.escolavirtual.gov.br/trilha/179) <br>
-2 - [Trilha: Gestores Públicos Municipais – Foco: Gestores Municipais (Parte I)](https://www.escolavirtual.gov.br/trilha/25) <br>
+6 - [Trilha: Gestores Públicos Municipais – Foco: Gestores Municipais (Parte I)](https://www.escolavirtual.gov.br/trilha/25) <br>
 
 Obs:
 
