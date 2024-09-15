@@ -1,7 +1,6 @@
 **Formação ‐ Intermediaria**
 
 1 - [Pós-graduação MBA em Administração Patrimonial em Organizações Públicas](https://www.iesb.br/cursos/pos-ead-em-administracao-patrimonial-em-organizacoes-publicas/) <br>
-2 - [Pós-Graduação em Governança Pública](https://grupoevolucao.com/curso/pos-governanca-publica/)<br>
 
 **Cursos para aumentar seu conhecimento em gestão pública** <br>
 [[Faça conforme seu interesse e disponibilidade]]
