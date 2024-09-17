@@ -11,13 +11,14 @@
 
 3 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) <br>
 
-
 **Cursos complementares**
 
 5 - [Trilha: Contratações Públicas: Gestão do Contrato](https://www.escolavirtual.gov.br/trilha/179) <br>
 6 - [Trilha: Gestores Públicos Municipais – Foco: Gestores Municipais (Parte I)](https://www.escolavirtual.gov.br/trilha/25) <br>
 
-Obs:
+Siga para formação [INTERMÉDIARIA](https://github.com/Wanderson304/Gestao-Publica/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-B%C3%A1sica) <br>
+
+**Obs:**
 
 Durante a 1º Pós fazer em paralelo a **Formação Administrativa**  [VEJA AQUI](https://github.com/Wanderson304/Gestao-Publica/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Administrativa)<br>
 Durante a 2º Pós fazer em paralelo a **Formação preparação para concursos públicos Área Administrativa** [VEJA AQUI](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Ordem-de-Leitura)  <br>
