@@ -22,5 +22,6 @@ Cronograma de estudos:
 [PÓS em POLÍTICAS PÚBLICAS: PLANEJAMENTO E GESTÃO](https://www.facuvale.com.br/curso/politicas-publicas-planejamento-e-gestao) <br>
 [MBA EXECUTIVO EM SERVIÇOS SOCIAIS E POLÍTICAS PÚBLICAS](https://www.facuvale.com.br/curso/mba-executivo-em-servicos-sociais-e-politicas-publicas) <br>
 
+[[Empresas para ajudar a encontrar emprego na Área de Gestão Pública]] 
 
-
+[Carreira Plena](https://carreiraplena.com.br/?gad_source=1&gclid=EAIaIQobChMIlcmTtYvJiAMVjmFIAB1iEhQmEAAYAyAAEgKuKfD_BwE) <br>
