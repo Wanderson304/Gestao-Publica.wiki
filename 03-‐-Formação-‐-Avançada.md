@@ -13,3 +13,7 @@
 
 1 - [Pós-graduação MBA em Gestão Financeira e Orçamentária em Organizações Públicas](https://wpos.com.br/pos-graduacao/curso/gestao-financeira-orcamentaria-organizacoes-publicas) <br>
 2 - [Pós-graduação MBA em Auditoria em Organizações do Setor Público](https://wpos.com.br/pos-graduacao/curso/auditoria-organizacoes-setor-publico) <br>
+
+**Observações**
+
+Até aqui você se formou. Caso não consiga um bom emprego em serviços privados ou público continue focando em concurso para área Administrativa e Gestão Pública.
