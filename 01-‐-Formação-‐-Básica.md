@@ -5,7 +5,6 @@
 
 1 - [Pós-Graduação em Gestão Pública]() - OK <br> 
 2 - [Trilha em Gestão de Políticas Públicas](https://www.escolavirtual.gov.br/trilha/130) - ... <br>
-
 3 - [MBA em Gestão de Serviços Sociais e Políticas Públicas](https://www.facuvale.com.br/curso/mba-em-gestao-de-servicos-sociais-e-politicas-publicas) <br>
 
 [[Quando terminar a segunda pós, imprimir o currículo e a e os 3 certificados de curso superior e dá na mão do Felipe e dizer que estar preparada para um cargo de gestão]]
