@@ -10,6 +10,13 @@ Cronograma de estudos:
 - Trilha Cursos superiores <br>
 - Línguas (Inglês) <br>
 
-[[Obs: Excel todos os dias]]
+[[Observações]]
+
+- Excel todos os dias <br>
+- Se conseguir o serviço no CRAS de Santa Luzia do Paruá faça a pós abaixo: <br>
+
+[MBA em Gestão de Serviços Sociais e Políticas Públicas](https://www.facuvale.com.br/curso/mba-em-gestao-de-servicos-sociais-e-politicas-publicas) <br>
+
+
 
 
