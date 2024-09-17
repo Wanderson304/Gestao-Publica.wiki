@@ -12,7 +12,6 @@
 
 3 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) <br>
 
-[[Ao finalizar a 2º Pós você já está preparada para trabalhar no Setor Público e Realizar Concursos Públicos]] <br>
 
 **Cursos complementares**
 
