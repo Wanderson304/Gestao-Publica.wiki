@@ -9,3 +9,5 @@
 
 3 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte II)](https://www.escolavirtual.gov.br/trilha/26) <br>
 4 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte III)](https://www.escolavirtual.gov.br/trilha/136) <br>
+
+Siga para formação [AVANÇADA](https://github.com/Wanderson304/Gestao-Publica/wiki/03-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-Avan%C3%A7ada) <br>
