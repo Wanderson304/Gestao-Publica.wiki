@@ -14,9 +14,7 @@ Cronograma de estudos:
 
 - Excel todos os dias <br>
 - Se conseguir o serviço no CRAS de Santa Luzia do Paruá faça a pós abaixo: <br>
-
-[MBA em Gestão de Serviços Sociais e Políticas Públicas](https://www.facuvale.com.br/curso/mba-em-gestao-de-servicos-sociais-e-politicas-publicas) <br>
-
+- Foco em concurso público <br>
 
 
 
