@@ -7,8 +7,8 @@
 
 [[Faça conforme seu interesse e disponibilidade]]
 
-2 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte IV)](https://www.escolavirtual.gov.br/trilha/28) <br>
-3 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte V)](https://www.escolavirtual.gov.br/trilha/123) <br>
+3 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte IV)](https://www.escolavirtual.gov.br/trilha/28) <br>
+4 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte V)](https://www.escolavirtual.gov.br/trilha/123) <br>
 
 **Observações**
 
