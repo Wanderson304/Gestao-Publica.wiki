@@ -4,7 +4,9 @@
 **Cursos Superiores**
 
 1 - [Pós-Graduação em Gestão Pública]() - OK <br> 
-2 - [Trilha em Gestão de Políticas Públicas](https://www.escolavirtual.gov.br/trilha/130) - ... <br>
+2.1 - [Trilha em Gestão de Políticas Públicas](https://www.escolavirtual.gov.br/trilha/130) - ... <br>
+2.2 - [Produtividade e Gestão de Tempo](https://www.udemy.com/course/produtividade-e-gestao-de-tempo/) <br>
+2.3 - [Gestão de tarefas com Trello](https://www.youtube.com/watch?v=lW8A5HPpzTg&list=PLltHgIJnfTsAxhiV8Ah5Z8iEnIu3ehPVd) <br>
 3 - [MBA em Gestão de Serviços Sociais e Políticas Públicas](https://www.facuvale.com.br/curso/mba-em-gestao-de-servicos-sociais-e-politicas-publicas) <br>
 
 4.1 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) <br>
