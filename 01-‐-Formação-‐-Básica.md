@@ -7,7 +7,7 @@
 2 - [Trilha em Gestão de Políticas Públicas](https://www.escolavirtual.gov.br/trilha/130) - ... <br>
 3 - [MBA em Gestão de Serviços Sociais e Políticas Públicas](https://www.facuvale.com.br/curso/mba-em-gestao-de-servicos-sociais-e-politicas-publicas) <br>
 
-4 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) <br>
+4.1 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) <br>
 
 **Cursos complementares**
 
