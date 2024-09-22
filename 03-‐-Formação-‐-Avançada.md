@@ -1,7 +1,7 @@
 **Formação Avançada**
 
 1 - [Pós-Graduação em Governança Pública](https://grupoevolucao.com/curso/pos-governanca-publica/)<br>
-2 - [Pós-graduação MBA em Auditoria em Organizações do Setor Público](https://wpos.com.br/pos-graduacao/curso/auditoria-organizacoes-setor-publico) <br>
+2 - [Pós-graduação MBA em Auditoria em Organizações do Setor Público](https://unyleya.edu.br/pos-graduacao-ead/curso/auditoria-em-organizacoes-do-setor-publico) <br>
 
 **Cursos complementares**
 
