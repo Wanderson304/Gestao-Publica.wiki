@@ -16,7 +16,7 @@
 5 - [Trilha: Contratações Públicas: Gestão do Contrato](https://www.escolavirtual.gov.br/trilha/179) <br>
 6 - [Trilha: Gestores Públicos Municipais – Foco: Gestores Municipais (Parte I)](https://www.escolavirtual.gov.br/trilha/25) <br>
 
-Siga para formação [INTERMÉDIARIA](https://github.com/Wanderson304/Gestao-Publica/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-B%C3%A1sica) <br>
+Siga para formação [INTERMÉDIARIA](https://github.com/Wanderson304/Gestao-Publica/wiki/02-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-Intermediaria) <br>
 
 **Obs:**
 
