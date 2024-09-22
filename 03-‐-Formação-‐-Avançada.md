@@ -13,3 +13,5 @@
 **Observações**
 
 Até aqui você se formou. Caso não consiga um bom emprego em serviços privados ou público continue focando em concurso para área Administrativa e Gestão Pública.
+
+[VEJA AQUI OUTRAS OPÇÕES DE PÓS-GRADUAÇÃO](https://faculdadefocus.com.br/cursos?q=P%C3%BAblica) <br>
