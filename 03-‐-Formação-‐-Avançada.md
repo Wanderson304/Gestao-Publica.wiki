@@ -10,6 +10,8 @@
 3 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte IV)](https://www.escolavirtual.gov.br/trilha/28) <br>
 4 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte V)](https://www.escolavirtual.gov.br/trilha/123) <br>
 
+5 - [Pós-Graduação em Contabilidade Pública e Lei de Responsabilidade Fiscal](https://faculdadefocus.com.br/curso/pos-graduacao-em-contabilidade-publica-e-lei-de-responsabilidade-fiscal-cenes) <br>
+
 **Observações**
 
 Até aqui você se formou. Caso não consiga um bom emprego em serviços privados ou público continue focando em concurso para área Administrativa e Gestão Pública.
