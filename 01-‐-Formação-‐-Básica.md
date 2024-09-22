@@ -9,7 +9,7 @@
 
 [[Quando terminar a segunda pós você estará pronta para assumir o serviço do CRAS, imprime o SEU currículo e os 3 certificados de cursos superior e dá na mão do Felipe Ferraz e diga que estar preparada para um cargo de gestão]]
 
-3 - [Trilha em Gestão das Políticas Públicas Municipais](https://github.com/Wanderson304/Gestao-Publica/wiki/02-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-Intermediaria) <br>
+4 - [Trilha em Gestão das Políticas Públicas Municipais](https://github.com/Wanderson304/Gestao-Publica/wiki/02-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-Intermediaria) <br>
 
 **Cursos complementares**
 
