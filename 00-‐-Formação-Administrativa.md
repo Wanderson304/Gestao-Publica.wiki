@@ -11,6 +11,7 @@ _Mínimo 2 horas de estudos a cada sábado_
 
 [AULÃO DE EXCEL 2024 | Nível Básico](https://www.youtube.com/watch?v=I2taMQ3j6qo&list=PL_Q1UZN6PAWqrBdTnR7blwmzGXmkPzMVY) <br>
 [Curso de Excel Avançado](https://www.youtube.com/watch?v=OCShH-8cAUQ&list=PL-QAz5R5Rlm4IWX_sDPOwumEhh90-B61N) <br>
+[Curso de Windows 10 Essencial](https://www.udemy.com/course/curso-windows-10-essencial/) <br>
 [Curso de Excel Básico ao Avançad](https://www.youtube.com/watch?v=raNKKzdoGjM&list=PLuW5QiGmtLDBoMf4tMLNYJ9CqIS6u4rsP&index=6) <br>
 
 [Assistente Administrativo](https://www.udemy.com/course/assistente-administrativo-na-pratica/?couponCode=LEADERSALE24A) <br>
