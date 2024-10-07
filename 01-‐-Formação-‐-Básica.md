@@ -21,5 +21,6 @@ Siga para formação [INTERMÉDIARIA](https://github.com/Wanderson304/Gestao-Pub
 **Obs:**
 
 Durante a 1º Pós fazer em paralelo a **Formação Administrativa**  <br> 
-[VEJA AQUI](https://github.com/Wanderson304/Gestao-Publica/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Administrativa)<br>
+[VEJA AQUI](https://github.com/Wanderson304/Gestao-Publica/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Administrativa)<br> <br>
+
 Durante a 2º Pós fazer em paralelo a **Formação preparação para concursos públicos Área de Gestão Pública e Administrativa** [VEJA AQUI](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Ordem-de-Leitura)  <br>
