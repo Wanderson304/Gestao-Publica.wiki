@@ -3,8 +3,8 @@
 
 Conseguir emprego na Area Administrativa e tentar passar em concursos nas áreas abaixo:
 
-Administrativa <br>
-Controles Internos <br>
+- Administrativa <br>
+- Controles Internos <br>
 
 
 Cronograma de estudos:
