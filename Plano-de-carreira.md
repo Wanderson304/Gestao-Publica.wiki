@@ -1,7 +1,10 @@
 
 **Plano de carreira**
 
-Conseguir emprego na Area Administrativa e tentar passar em concursos da Area de Administrativa <br>
+Conseguir emprego na Area Administrativa e tentar passar em concursos nas áreas abaixo:
+
+Administrativa <br>
+Controles Internos <br>
 
 
 Cronograma de estudos:
