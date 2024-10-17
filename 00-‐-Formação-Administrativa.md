@@ -22,6 +22,9 @@ _Mínimo 2 horas de estudos a cada sábado_
 [Outlook Web](https://www.youtube.com/watch?v=dT_P5kQpSMM) <br>
 [Formação PowerPoint](https://www.youtube.com/watch?v=eoE_O_nVWcM&list=PL-QAz5R5Rlm5Lkhsh2ln7ZjHz14iUr75e) <br>
 
+[Microsoft Word 2016 - Básico](https://www.youtube.com/watch?v=59lDXVkqlqQ&list=PLHz_AreHm4dkxM_0dinX7l_WUxpG-VrC-) <br>
+[Microsoft Word 2016 - Avançado](https://www.youtube.com/watch?v=wG1M0-2p5Bs&list=PLzaKJ96HY83v0mkleor3JO5_dPyp9q48l) <br>
+
 [Analista Administrativo](https://www.udemy.com/course/assistente-administrativo-petra/?couponCode=LEADERSALE24A) <br>
 [Administração de Empresas](https://www.udemy.com/course/administracao-de-empresas/?couponCode=LEADERSALE24A) <br>
 
