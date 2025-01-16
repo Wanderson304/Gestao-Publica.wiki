@@ -1,7 +1,6 @@
 **Formação ‐ Intermediaria**
 
-1 - [MBA em Práticas de Gestão na Administração Pública](https://faculdadefocus.com.br/curso/mba-em-praticas-de-gestao-na-administracao-publica?gad_source=1&gclid=Cj0KCQjwrKu2BhDkARIsAD7GBouTkDY5Oms82WLU05DV76ecGUsd8ljr8WlZM2LVlv7z5iYuyvr-78IaArEWEALw_wcB) <br>
-2 - [MBA em Administração Patrimonial em Organizações Públicas](https://www.iesb.br/cursos/pos-ead-em-administracao-patrimonial-em-organizacoes-publicas/) <br>
+1 - [MBA em Administração Patrimonial em Organizações Públicas](https://www.iesb.br/cursos/pos-ead-em-administracao-patrimonial-em-organizacoes-publicas/) <br>
 
 **Cursos complementares**
 
