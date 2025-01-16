@@ -9,6 +9,7 @@
 
 3 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte IV)](https://www.escolavirtual.gov.br/trilha/28) <br>
 4 - [Trilha Gestores Públicos Municipais – Foco: Gestores Municipais (Parte V)](https://www.escolavirtual.gov.br/trilha/123) <br>
+
 5 - [Pós-graduação em Direito Público Licitatório](https://faculdadefocus.com.br/curso/pos-graduacao-em-direito-publico-licitatorio) <br>
 
 **Observações**
