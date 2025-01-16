@@ -1,7 +1,7 @@
 **Formação ‐ Intermediaria**
 
-1 - [MBA em Administração Patrimonial em Organizações Públicas](https://www.iesb.br/cursos/pos-ead-em-administracao-patrimonial-em-organizacoes-publicas/) <br>
-2 - [Pós-Graduação em Contabilidade Pública e Lei de Responsabilidade Fiscal](https://faculdadefocus.com.br/curso/pos-graduacao-em-contabilidade-publica-e-lei-de-responsabilidade-fiscal-cenes) <br>
+1 - [Pós-Graduação em Contabilidade Pública e Lei de Responsabilidade Fiscal](https://faculdadefocus.com.br/curso/pos-graduacao-em-contabilidade-publica-e-lei-de-responsabilidade-fiscal-cenes) <br>
+2 - [MBA em Administração Patrimonial em Organizações Públicas](https://www.iesb.br/cursos/pos-ead-em-administracao-patrimonial-em-organizacoes-publicas/) <br>
 
 **Cursos complementares**
 
