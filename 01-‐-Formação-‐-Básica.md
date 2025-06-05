@@ -10,7 +10,13 @@
 0.3 - [Pós-gradação em Direito Administrativo e Gestão Pública](https://www.facuvale.com.br/curso/direito-administrativo-e-gestao-publica) - OK <br>
 
 4.1 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) - OK <br>
-4.2 - [MBA em Práticas de Gestão na Administração Pública](https://faculdadefocus.com.br/curso/mba-em-praticas-de-gestao-na-administracao-publica?gad_source=1&gclid=Cj0KCQjwrKu2BhDkARIsAD7GBouTkDY5Oms82WLU05DV76ecGUsd8ljr8WlZM2LVlv7z5iYuyvr-78IaArEWEALw_wcB) - ... <br>
+
+4.2 - [Pós em Contabilidade e Finanças Empresariais](https://uniube.br/curso/ead/pos-graduacao/mba-em-contabilidade-e-financas-empresariais) - ... <br>
+4.3 - [Pós em Gestão Fiscal e Tributária](https://faculdadefocus.com.br/curso/mba-em-gestao-fiscal-e-tributaria-cenes#:~:text=Sobre%20o%20MBA%20em%20Gest%C3%A3o%20Fiscal%20e%20Tribut%C3%A1ria&text=Este%20MBA%20%C3%A9%20a%20escolha,seus%20pap%C3%A9is%20atuais%20e%20futuros.) <br>
+
+[[Obs]] Procurar emprego de auxilia Fiscal, Analista Fiscal Junior ... Outros... 
+
+4.5 - [Pós em Reforma Tributária e Prática Fiscal](https://pos.contabilidadefacilitada.com/rt/conteudo-programatico/) <br> 
 
 **Cursos complementares**
 
