@@ -8,7 +8,6 @@
 2.2 - [Produtividade e Gestão de Tempo](https://www.udemy.com/course/produtividade-e-gestao-de-tempo/) - OK <br>
 2.3 - [Gestão de tarefas com Trello](https://www.youtube.com/watch?v=lW8A5HPpzTg&list=PLltHgIJnfTsAxhiV8Ah5Z8iEnIu3ehPVd) - OK <br>
 0.3 - [Pós-gradação em Direito Administrativo e Gestão Pública](https://www.facuvale.com.br/curso/direito-administrativo-e-gestao-publica) - OK <br>
-
 4.1 - [Trilha em Gestão das Políticas Públicas Municipais](https://www.escolavirtual.gov.br/trilha/103) - OK <br>
 
 4.2 - [Pós em Contabilidade e Finanças Empresariais](https://uniube.br/curso/ead/pos-graduacao/mba-em-contabilidade-e-financas-empresariais) - ... <br>
